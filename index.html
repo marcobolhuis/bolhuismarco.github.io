@@ -1,0 +1,128 @@
+<!doctype html>
+<html lang="nl">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Marco Bolhuis – CV / Resume</title>
+  <meta name="description" content="Het online CV van Marco Bolhuis (NL/EN). Safety & Facilities professional met focus op HSE, datacenters en continuïteit." />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='0.9em' font-size='90'%3E📄%3C/text%3E%3C/svg%3E" />
+  <!-- Tailwind CSS via CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      darkMode: 'class'
+    }
+  </script>
+  <style>
+    @media print {
+      .no-print { display: none !important; }
+      body { color: #000; }
+      a { color: #000; text-decoration: none; }
+      .card { box-shadow: none !important; border: 1px solid #e5e7eb; }
+    }
+    :root { --accent: #0f172a; }
+    .btn-accent { background: var(--accent); color: white; }
+    .btn-accent-outline { border: 1px solid var(--accent); color: var(--accent); background: white; }
+  </style>
+</head>
+<body class="bg-slate-50 dark:bg-slate-900 text-slate-800 dark:text-slate-100 antialiased">
+  <main class="max-w-4xl mx-auto p-6 md:p-10">
+    <!-- Header / Controls -->
+    <div class="flex flex-col md:flex-row items-start md:items-center justify-between gap-4 mb-8">
+      <div>
+        <h1 class="text-3xl md:text-4xl font-bold tracking-tight">Marco Bolhuis</h1>
+        <p class="text-slate-600 dark:text-slate-300">HSE / Safety trainee · Data Center Facilities · Groningen, NL</p>
+      </div>
+      <div class="no-print flex items-center gap-2">
+        <button id="btn-nl" class="px-3 py-2 rounded-xl btn-accent text-sm">NL</button>
+        <button id="btn-en" class="px-3 py-2 rounded-xl btn-accent-outline text-sm">EN</button>
+        <button id="btn-theme" class="px-3 py-2 rounded-xl bg-white border text-sm">🌙</button>
+        <button onclick="window.print()" class="px-3 py-2 rounded-xl bg-white border text-sm">Download PDF</button>
+      </div>
+    </div>
+
+    <!-- Contact / Quick facts -->
+    <section class="grid md:grid-cols-3 gap-4 mb-6">
+      <div class="card p-4 bg-white dark:bg-slate-800 rounded-2xl shadow">
+        <h2 class="font-semibold mb-2" data-i18n-nl="Contact" data-i18n-en="Contact">Contact</h2>
+        <ul class="space-y-1 text-sm">
+          <li><span class="font-medium">E:</span> <a href="mailto:marco.bolhuis@gmail.com" class="underline">marco.bolhuis@gmail.com</a></li>
+          <li><span class="font-medium">T:</span> +31 6 52868654</li>
+          <li><span class="font-medium" data-i18n-nl="Locatie" data-i18n-en="Location">Locatie</span>: Winschoten / Groningen</li>
+          <li><a href="https://www.linkedin.com/in/marcobolhuis" class="underline" target="_blank" rel="noopener">LinkedIn</a></li>
+        </ul>
+      </div>
+      <div class="card p-4 bg-white dark:bg-slate-800 rounded-2xl shadow">
+        <h2 class="font-semibold mb-2" data-i18n-nl="Profiel" data-i18n-en="Profile">Profiel</h2>
+        <p class="text-sm" data-i18n-nl="Hands-on veiligheidsprofessional in opleiding (BVK → MVK) met ervaring in datacenter faciliteiten, inspectierondes (OOG), incidentmelding en RI&E-ondersteuning. Gericht op helder communiceren, orde & netheid en continu verbeteren." data-i18n-en="Hands-on safety professional in training (BVK → MVK) with data center facilities experience, inspections, incident reporting and risk assessment support. Strong communicator focused on order, safety and continuous improvement."></p>
+      </div>
+      <div class="card p-4 bg-white dark:bg-slate-800 rounded-2xl shadow">
+        <h2 class="font-semibold mb-2" data-i18n-nl="Kerncompetenties" data-i18n-en="Key skills">Kerncompetenties</h2>
+        <ul class="list-disc ml-5 text-sm space-y-1">
+          <li data-i18n-nl="HSE-basis: LMRA, TRA, 5xWHA" data-i18n-en="HSE basics: LMRA, TRA, 5-Whys">HSE-basis: LMRA, TRA, 5-Whys</li>
+          <li data-i18n-nl="RI&E-ondersteuning (Kinney & Wiruth)" data-i18n-en="Risk assessment support (Kinney & Wiruth)">RI&E-ondersteuning (Kinney & Wiruth)</li>
+          <li data-i18n-nl="Datacenter faciliteiten & 24/7 control room" data-i18n-en="Data center facilities & 24/7 control room">Datacenter faciliteiten & 24/7 control room</li>
+          <li data-i18n-nl="Incidentmelding & opvolging" data-i18n-en="Incident reporting & follow-up">Incidentmelding & opvolging</li>
+          <li data-i18n-nl="VCA-VOL, orde & netheid (5S)" data-i18n-en="VCA-VOL, housekeeping (5S)">VCA-VOL, orde & netheid (5S)</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Contact Form -->
+    <section class="card p-6 bg-white dark:bg-slate-800 rounded-2xl shadow mb-6">
+      <h2 class="text-xl font-semibold mb-3" data-i18n-nl="Contactformulier" data-i18n-en="Contact form">Contactformulier</h2>
+      <form id="contact-form" action="https://formspree.io/f/your-endpoint" method="POST" class="grid gap-4">
+        <div>
+          <label class="block text-sm font-medium mb-1" for="name">Naam / Name</label>
+          <input class="w-full p-2 rounded-lg border dark:bg-slate-700" type="text" id="name" name="name" required>
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-1" for="email">Email</label>
+          <input class="w-full p-2 rounded-lg border dark:bg-slate-700" type="email" id="email" name="email" required>
+        </div>
+        <div>
+          <label class="block text-sm font-medium mb-1" for="message">Bericht / Message</label>
+          <textarea class="w-full p-2 rounded-lg border dark:bg-slate-700" id="message" name="message" rows="4" required></textarea>
+        </div>
+        <button type="submit" class="px-4 py-2 rounded-xl btn-accent text-sm">Verstuur</button>
+      </form>
+    </section>
+
+    <footer class="text-center text-xs text-slate-500 dark:text-slate-400 mt-8">
+      © <span id="year"></span> Marco Bolhuis — <span data-i18n-nl="CV website" data-i18n-en="CV website">CV website</span>
+    </footer>
+  </main>
+
+  <script>
+    const btnNL = document.querySelector('#btn-nl');
+    const btnEN = document.querySelector('#btn-en');
+    const btnTheme = document.querySelector('#btn-theme');
+
+    function setLang(lang) {
+      document.documentElement.lang = lang === 'en' ? 'en' : 'nl';
+      document.querySelectorAll('[data-i18n-nl]').forEach(el => {
+        el.textContent = lang === 'en' ? el.getAttribute('data-i18n-en') : el.getAttribute('data-i18n-nl');
+      });
+      if (lang === 'en') {
+        btnEN.className = 'px-3 py-2 rounded-xl btn-accent text-sm';
+        btnNL.className = 'px-3 py-2 rounded-xl btn-accent-outline text-sm';
+      } else {
+        btnNL.className = 'px-3 py-2 rounded-xl btn-accent text-sm';
+        btnEN.className = 'px-3 py-2 rounded-xl btn-accent-outline text-sm';
+      }
+      document.title = lang === 'en' ? 'Marco Bolhuis – Resume' : 'Marco Bolhuis – CV';
+    }
+
+    btnNL.addEventListener('click', () => setLang('nl'));
+    btnEN.addEventListener('click', () => setLang('en'));
+
+    // Theme toggle
+    btnTheme.addEventListener('click', () => {
+      document.documentElement.classList.toggle('dark');
+    });
+
+    setLang('nl');
+    document.querySelector('#year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
